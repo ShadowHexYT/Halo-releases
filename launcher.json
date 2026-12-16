@@ -3,7 +3,7 @@
   "id": "halo",
   "name": "Halo",
   "type": "app",
-  "description": "See where game sounds come from: a sound radar overlay for players with one-sided or no hearing",
+  "description": "See where game sounds come from: a sound radar overlay and practice range for players with one-sided or no hearing",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
