@@ -11,7 +11,7 @@ where anything comes from. Halo reads the direction from the game's own audio, s
 ## Features
 
 - **Sound waves** around a ring: 72 bars rise and fall with the volume from each direction, coloured by pitch
-  (deep to high). Or calm arcs. Halo shows where and how loud, never what a sound is.
+  (deep to high). Or calm arcs. Out of the box Halo shows where and how loud, never what a sound is.
 - **Wave strip**: left and right volume scrolling under the ring, like a DJ deck.
 - **Ring themes**: Sound waves, Sonar, Bold, Minimal, Ribbon (a straight bar like a shooter compass) and Arcs, with an
   optional dark backing for bright games, plus thickness and bar height.
@@ -20,7 +20,11 @@ where anything comes from. Halo reads the direction from the game's own audio, s
 - **Studio manager**: a live stage with every overlay part as a layer you can show, hide, select and drag, and an
   inspector for the selected part. An **in-game quick panel** (Ctrl+Alt+O) changes the look mid-match.
 - **Learns while you play**: press Ctrl+Alt+M after your own sound ("That's me") or Ctrl+Alt+H to hide sounds like
-  the last one. Your footsteps are also learned by their rhythm. Never names a sound.
+  the last one. Your footsteps are also learned by their rhythm.
+- **Game profiles** that switch by themselves, and **only while a game is in front** mode.
+- **Hearing check**: two minutes with headphones suggests your hearing profile.
+- **Direction on normal headphones** from which ear hears a sound first, plus **distance** (far sounds fainter).
+- **Weak-side mark by ear** in one-ear mixes, and **DualSense** rumble.
 - **Ignored apps**: Spotify, Discord voice, videos in the browser and anything else you pick never show on the radar.
   You still hear them.
 - **Your own sounds** (played the same in both ears) glow as a faint inner ring instead of pointing anywhere.
@@ -28,13 +32,21 @@ where anything comes from. Halo reads the direction from the game's own audio, s
 - **Edge glow** on the left or right edge (and optionally top and bottom for ahead and behind).
 - **Hearing profile**: hearing level per ear (normal to none) and which pitches are hardest. Sounds on the harder
   side, at those pitches, are drawn bigger and stay longer, by an amount you choose. Or show only that side.
-- **Surround helper**: the game plays into a 7.1 device, Halo reads all 8 channels for a full 360Â° radar and plays
+- **Surround helper**: the game plays into a 7.1 device, Halo reads all 8 channels for a full 360° radar and plays
   a stereo, mono, left-ear-only or right-ear-only mix on your headphones.
 - **Accessibility**: colour-blind-safe and high-contrast palettes, direction in words ("Behind left"), adjustable
   text size, no-flash mode, less motion.
 - **Controller rumble** toward the sound (Xbox-style controllers).
 - **Several sounds at once** on surround devices, each pointing its own way.
 - **Check directions**: plays soft clicks on each speaker and shows where Halo heard them.
+- **Sound names (optional, off by default)**: names footsteps, gunshots, explosions, doors, voices, vehicles and glass
+  next to the ring. Turning it on shows a warning first: **some games and tournaments count this as cheating**, so
+  check each game's rules and keep it off in that game's profile where it isn't allowed. Uses Google's YAMNet sound
+  model (Apache 2.0, 16 MB, downloaded once when you turn it on, checked by SHA-256), run on your PC by tract.
+- **Practice range**: Halo plays footsteps, gunshots (near and far), doors, explosions, glass, hits and reloads from
+  a random direction and distance; you point to where you heard it and see where it really was. Tracks your
+  progress for each side. Save sounds from your own games to practise with (Ctrl+Alt+R, kept on your PC). Built-in
+  sounds are public-domain (CC0) recordings, see `src-tauri/sounds/CREDITS.md`.
 - **Recent sounds**: the last few sounds with their direction, for when one went by too fast.
 - Shortcuts: `Ctrl+Alt+P` shows or hides the radar, `Ctrl+Alt+T` shows test sounds.
 
