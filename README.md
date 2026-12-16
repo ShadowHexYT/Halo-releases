@@ -36,7 +36,8 @@ where anything comes from. Halo reads the direction from the game's own audio, s
   a stereo, mono, left-ear-only or right-ear-only mix on your headphones.
 - **Accessibility**: color-blind-safe and high-contrast palettes, direction in words ("Behind left"), adjustable
   text size, no-flash mode, less motion.
-- **Controller rumble** toward the sound (Xbox-style controllers).
+- **Controller rumble** toward the sound (Xbox-style controllers and DualSense). Settings, Controller lists your
+  controllers with a buzz test for each side and a live test of every button and stick.
 - **Several sounds at once** on surround devices, each pointing its own way.
 - **Check directions**: plays soft clicks on each speaker and shows where Halo heard them.
 - **Sound names (optional, off by default)**: names footsteps, gunshots, explosions, doors, voices, vehicles and glass
@@ -44,11 +45,13 @@ where anything comes from. Halo reads the direction from the game's own audio, s
   check each game's rules and keep it off in that game's profile where it isn't allowed. Uses Google's YAMNet sound
   model (Apache 2.0, 16 MB, downloaded once when you turn it on, checked by SHA-256), run on your PC by tract.
 - **Practice range**: Halo plays footsteps, gunshots (near and far), doors, explosions, glass, hits and reloads from
-  a random direction and distance; you point to where you heard it and see where it really was. Tracks your
-  progress for each side. Save sounds from your own games to practice with (Ctrl+Alt+R, kept on your PC). Built-in
+  a random direction and distance; you point to where you heard it and see where it really was. Practice with
+  Halo's radar showing (it's drawn inside the answer ring, and you see where Halo pointed) or with your ears only.
+  Tracks your progress for each side, with Halo and without. Save sounds from your own games to practice with (Ctrl+Alt+R, kept on your PC). Built-in
   sounds are public-domain (CC0) recordings, see `src-tauri/sounds/CREDITS.md`.
 - **Recent sounds**: the last few sounds with their direction, for when one went by too fast.
-- Shortcuts: `Ctrl+Alt+P` shows or hides the radar, `Ctrl+Alt+T` shows test sounds.
+- Shortcuts: `Ctrl+Alt+P` shows or hides the radar, `Ctrl+Alt+T` shows test sounds. Every shortcut can be changed
+  in Settings, Shortcuts.
 
 ## Requirements
 
