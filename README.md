@@ -10,7 +10,7 @@ where anything comes from. Halo reads the direction from the game's own audio, s
 
 ## Features
 
-- **Sound waves** around a ring: 72 bars rise and fall with the volume from each direction, coloured by pitch
+- **Sound waves** around a ring: 72 bars rise and fall with the volume from each direction, colored by pitch
   (deep to high). Or calm arcs. Out of the box Halo shows where and how loud, never what a sound is.
 - **Wave strip**: left and right volume scrolling under the ring, like a DJ deck.
 - **Ring themes**: Sound waves, Sonar, Bold, Minimal, Ribbon (a straight bar like a shooter compass) and Arcs, with an
@@ -34,7 +34,7 @@ where anything comes from. Halo reads the direction from the game's own audio, s
   side, at those pitches, are drawn bigger and stay longer, by an amount you choose. Or show only that side.
 - **Surround helper**: the game plays into a 7.1 device, Halo reads all 8 channels for a full 360° radar and plays
   a stereo, mono, left-ear-only or right-ear-only mix on your headphones.
-- **Accessibility**: colour-blind-safe and high-contrast palettes, direction in words ("Behind left"), adjustable
+- **Accessibility**: color-blind-safe and high-contrast palettes, direction in words ("Behind left"), adjustable
   text size, no-flash mode, less motion.
 - **Controller rumble** toward the sound (Xbox-style controllers).
 - **Several sounds at once** on surround devices, each pointing its own way.
@@ -45,7 +45,7 @@ where anything comes from. Halo reads the direction from the game's own audio, s
   model (Apache 2.0, 16 MB, downloaded once when you turn it on, checked by SHA-256), run on your PC by tract.
 - **Practice range**: Halo plays footsteps, gunshots (near and far), doors, explosions, glass, hits and reloads from
   a random direction and distance; you point to where you heard it and see where it really was. Tracks your
-  progress for each side. Save sounds from your own games to practise with (Ctrl+Alt+R, kept on your PC). Built-in
+  progress for each side. Save sounds from your own games to practice with (Ctrl+Alt+R, kept on your PC). Built-in
   sounds are public-domain (CC0) recordings, see `src-tauri/sounds/CREDITS.md`.
 - **Recent sounds**: the last few sounds with their direction, for when one went by too fast.
 - Shortcuts: `Ctrl+Alt+P` shows or hides the radar, `Ctrl+Alt+T` shows test sounds.
