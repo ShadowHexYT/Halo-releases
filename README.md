@@ -8,6 +8,8 @@ Made for players with microtia, aural atresia or any one-sided hearing loss, and
 hearing everything. With hearing in one ear, sounds on the other side can be quiet or missing and it's hard to tell
 where anything comes from. Halo reads the direction from the game's own audio, so it works however you hear it.
 
+Adjust the wave ring and edge glow, follow simultaneous sounds by pitch and save a game sound for practice.
+
 ## Features
 
 - **Sound waves** around a ring: 72 bars rise and fall with the volume from each direction, colored by pitch
