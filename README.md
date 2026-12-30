@@ -49,8 +49,8 @@ Adjust the wave ring and edge glow, follow simultaneous sounds by pitch and save
 - **Practice range**: Halo plays footsteps, gunshots (near and far), doors, explosions, glass, hits and reloads from
   a random direction and distance; you point to where you heard it and see where it really was. Practice with
   Halo's radar showing (it's drawn inside the answer ring, and you see where Halo pointed) or with your ears only.
-  Tracks your progress for each side, with Halo and without. Save sounds from your own games to practice with (Ctrl+Alt+R, kept on your PC). Built-in
-  sounds are public-domain (CC0) recordings, see `src-tauri/sounds/CREDITS.md`.
+  Track your accuracy in left or right rounds and your average error in degrees on the direction ring.
+  Save sounds from your own games with Ctrl+Alt+R. The built-in sounds are public-domain (CC0) recordings.
 - **Recent sounds**: the last few sounds with their direction, for when one went by too fast.
 - Shortcuts: `Ctrl+Alt+P` shows or hides the radar, `Ctrl+Alt+T` shows test sounds. Every shortcut can be changed
   in Settings, Shortcuts.
@@ -62,7 +62,9 @@ Adjust the wave ring and edge glow, follow simultaneous sounds by pitch and save
 - Stereo headphones give left and right only. For ahead and behind, set up the Surround helper (a free virtual
   cable such as VB-CABLE set to 7.1, or a surround USB headset with its own 7.1 driver).
 
-Halo only reads the sound Windows is already playing. It never touches the game, and nothing leaves your PC.
+Halo reads the sound Windows is already playing. It doesn’t modify the game. Audio analysis and saved clips
+stay on your PC. Halo goes online to check for updates, fetch game pictures you select from Steam and download
+the optional sound recognition model when you enable it.
 If a game has its own sound visualizer (Fortnite's Visualize Sound Effects), use that too.
 
 ## Install
